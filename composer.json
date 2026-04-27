@@ -1,0 +1,7 @@
+{
+  "name": "itflow/enhanced-tools",
+  "description": "Unified Intake and System Backup modules for ITFlow",
+  "type": "project",
+  "license": "MIT",
+  "require": {}
+}

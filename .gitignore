@@ -1,0 +1,2 @@
+modules/system_backup/backups/*.zip
+modules/system_backup/data/*.json

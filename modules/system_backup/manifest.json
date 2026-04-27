@@ -1,0 +1,7 @@
+{
+  "name": "System Backup",
+  "description": "Backup manual si automat pentru ITFlow.",
+  "author": "Dorin George Cristian	",
+  "version": "2.0.0",
+  "entry_point": "backup.php"
+}

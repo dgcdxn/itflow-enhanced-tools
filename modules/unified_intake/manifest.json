@@ -1,0 +1,7 @@
+{
+  "name": "Unified Intake",
+  "description": "Formular unificat pentru creare client, asset si ticket in ITFlow.",
+  "author": "Dorin George Cristian	",
+  "version": "1.0.0",
+  "entry_point": "form.php"
+}

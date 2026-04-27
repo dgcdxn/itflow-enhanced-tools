@@ -1,0 +1,20 @@
+name: Build Release
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build zip
+        run: zip -r itflow-enhanced-tools-${GITHUB_REF_NAME}.zip modules README.md LICENSE.md CHANGELOG.md install.sh composer.json
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: itflow-enhanced-tools-${{ github.ref_name }}.zip
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
